@@ -1,0 +1,17 @@
+[Unit]
+Description=Corridor assistant: uses the computer for the user (Qwen4-35B)
+After=corridor-session.service
+StartLimitIntervalSec=0
+
+[Service]
+ExecStart=/usr/bin/python3 -B %h/.local/share/corridor-local/asistan/asistand.py
+Environment=ASISTAN_MOTOR=yerel ASISTAN_YOL=api
+# Kendi model sunucun:
+#Environment=ASISTAN_API=https://api.example.com/v1
+Restart=always
+RestartSec=4
+UMask=0077
+UnsetEnvironment=LD_PRELOAD
+
+[Install]
+WantedBy=default.target

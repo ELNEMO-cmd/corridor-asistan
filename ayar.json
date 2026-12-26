@@ -1,0 +1,12 @@
+{"permissions": {
+  "defaultMode": "auto",
+  "allow": ["Read", "Glob", "Grep", "WebSearch", "WebFetch", "Edit(./hafiza.md)", "Write(./hafiza.md)",
+    "mcp__masaustu__durum", "mcp__masaustu__ekran", "mcp__masaustu__pencere", "mcp__masaustu__masaustu", "mcp__masaustu__ac",
+    "mcp__masaustu__ses", "mcp__masaustu__parlaklik", "mcp__masaustu__bildirim", "mcp__masaustu__pano", "mcp__masaustu__kamera"],
+  "ask": ["Bash(sudo:*)", "Bash(rm:*)", "Bash(rmdir:*)", "Bash(shred:*)", "Bash(dd:*)", "Bash(mkfs:*)", "Bash(git push:*)", "Bash(gh:*)",
+    "Bash(ssh:*)", "Bash(scp:*)", "Bash(rsync:*)", "Bash(reboot:*)", "Bash(poweroff:*)", "Bash(shutdown:*)", "Bash(systemctl:*)", "Bash(loginctl:*)",
+    "Bash(corridor:*)", "Bash(kill:*)", "Bash(pkill:*)", "Bash(killall:*)", "Bash(crontab:*)", "Bash(mail:*)", "Bash(sendmail:*)"],
+  "deny": ["Read(~/.ssh/**)", "Read(~/.claude/**)", "Read(~/.codex/auth.json)", "Read(~/.gnupg/**)", "Read(~/.config/BraveSoftware/**)", "Read(~/.config/corridor/*.key)",
+    "Read(~/.config/corridor/backup.pass)", "Read(~/.local/state/corridor/**)", "Read(~/.local/share/keyrings/**)", "Read(**/.env)",
+    "Edit(~/.ssh/**)", "Edit(~/.claude/**)", "Edit(~/.codex/**)", "Edit(~/.config/systemd/**)", "Edit(~/.local/share/corridor/**)", "Edit(~/.local/share/corridor-local/**)", "Edit(~/.bashrc)", "Edit(~/.zshrc)", "Edit(~/.profile)"]
+}}

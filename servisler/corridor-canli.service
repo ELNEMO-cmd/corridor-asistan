@@ -1,0 +1,15 @@
+[Unit]
+Description=Corridor assistant: shared session (sees the screen on request, points at things, own cursor)
+After=corridor-session.service
+StartLimitIntervalSec=0
+
+[Service]
+ExecStart=/usr/bin/bash %h/.local/share/corridor-local/asistan/canli/run.sh
+ExecStopPost=/usr/bin/bash %h/.local/share/corridor-local/asistan/canli/birak.sh
+Restart=always
+RestartSec=3
+UMask=0077
+UnsetEnvironment=LD_PRELOAD
+
+[Install]
+WantedBy=default.target

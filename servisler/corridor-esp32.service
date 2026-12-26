@@ -1,0 +1,13 @@
+[Unit]
+Description=ESP32 camera (and later motor) over USB
+StartLimitIntervalSec=0
+
+[Service]
+ExecStart=/usr/bin/python3 -B %h/.local/share/corridor-local/asistan/esp32/esp32.py servis
+Restart=always
+RestartSec=5
+UMask=0077
+UnsetEnvironment=LD_PRELOAD
+
+[Install]
+WantedBy=default.target

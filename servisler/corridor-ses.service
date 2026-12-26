@@ -1,0 +1,15 @@
+[Unit]
+Description=Corridor assistant: voice, and noticing when the user comes back
+After=corridor-asistan.service
+StartLimitIntervalSec=0
+
+[Service]
+ExecStartPre=/usr/bin/sudo -n /usr/bin/bash %h/.local/share/corridor-local/asistan/ortam_bagla.sh
+ExecStart=/run/corridor-asistan/python/bin/python3 -B %h/.local/share/corridor-local/asistan/gozcu.py
+Restart=always
+RestartSec=5
+UMask=0077
+UnsetEnvironment=LD_PRELOAD
+
+[Install]
+WantedBy=default.target

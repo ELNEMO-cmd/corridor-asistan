@@ -1,0 +1,4 @@
+yedek/
+.pio/
+*.log
+__pycache__/

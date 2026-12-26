@@ -1,0 +1,8 @@
+__pycache__/
+*.log
+ortam.img
+.oturum.json
+.claude-hata.log
+ortam.img
+ev/
+butce.json

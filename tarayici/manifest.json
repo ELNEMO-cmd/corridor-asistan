@@ -1,0 +1,11 @@
+{
+  "manifest_version": 3,
+  "name": "Ajan · sayfayı görür",
+  "version": "1.14",
+  "key": "MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAosUqlAUq1itPLcD/ioG/y2TLbRshovnv7dji2iSPmFZHsuml4HEmfINB5qHV2thdt+ntPSrDwyT/SK7H8v0h6LA5YP58o31bEefs0I5rdlWbrxDrS/fvTtqOFdoDHMIrL0ywGXjEDJjEm5qOnodoZZs6R1ee1rG9auqbrXOyS8LCkKqlRPVWHaU4gPdXCEGysN2SkSlbB88jTblSYvVb1YrHGNuMxf04sYhRyBQJy54txYh56ve4UF1JaUH4WelIipDRpoXW+5iZh295OZ4gRQLQr1opwNPahZx2Bb3L2NuxqNvjhVovQjel1WwgIPY0uXNP1Ml37rNav9s4yeDEXwIDAQAB",
+  "description": "Öndeki sayfanın parçalarını bu bilgisayardaki asistana gösterir ve onun adımlarını yapar. Yalnız 127.0.0.1 ile konuşur.",
+  "permissions": ["scripting", "tabs", "alarms"],
+  "host_permissions": ["<all_urls>"],
+  "incognito": "not_allowed",
+  "background": { "service_worker": "arka.js" }
+}
